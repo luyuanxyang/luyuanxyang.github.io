@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Luyuan Yang — Portfolio</title>
+  <style>
+    body { font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 2rem auto; max-width: 800px; padding: 0 1rem; }
+    header h1 { margin: 0 0 .25rem; }
+    nav a { margin-right: 1rem; }
+    h2 { margin-top: 2rem; }
+    .project { margin: 0 0 1.5rem; }
+    .tag { font-size: 0.85em; padding: .15rem .5rem; border-radius: 999px; border: 1px solid #ddd; }
+    footer { margin-top: 3rem; font-size: 0.9em; color: #666; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Luyuan Yang</h1>
+    <p>Graduate Student in Computer Science — Machine Learning, Reinforcement Learning, Cryptography</p>
+    <nav>
+      <a href="#bio">Bio</a>
+      <a href="#contact">Contact</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </header>
+
+  <section id="bio">
+    <h2>Bio</h2>
+    <p>
+      I am a graduate student at the University of Oklahoma (Gallogly College of Engineering).  
+      My research interests include machine learning (especially data efficiency, ensemble methods, and kNN theory), reinforcement learning, and cryptography.  
+      I also enjoy teaching and writing, with a long-term goal of becoming a college professor in computer science.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul>
+      <li>Email: <a href="mailto:luyuanxyang@ou.edu">luyuanxyang@ou.edu</a></li>
+      <li>GitHub: <a href="https://github.com/luyuanxyang">github.com/luyuanxyang</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/luyuanxyang">linkedin.com/in/luyuanxyang</a></li>
+      <li>Google Scholar: <a href="https://scholar.google.com/">Scholar Profile</a></li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>Bagging kNN with Random Projections <span class="tag">Machine Learning</span></h3>
+      <p>Developed and analyzed ensemble methods that combine kNN with Johnson–Lindenstrauss projections to improve sample efficiency and accuracy.</p>
+      <ul>
+        <li>Code: <a href="https://github.com/luyuanxyang/bagging-knn">GitHub repo</a></li>
+        <li>Data: <a href="https://archive.ics.uci.edu/">UCI datasets</a></li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>Ensemble Reinforcement Learning (STEVE-inspired) <span class="tag">RL</span></h3>
+      <p>Explored ensemble methods for RL using weighted critic aggregation and bootstrapped exploration strategies to improve sample efficiency.</p>
+      <ul>
+        <li>Code: <a href="https://github.com/luyuanxyang/ensemble-rl">GitHub repo</a></li>
+        <li>Docs: <a href="#">Research notes (PDF)</a></li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <h3>Cryptography Utilities <span class="tag">Security</span></h3>
+      <p>Implemented Python scripts for PBKDF2-based key derivation, AES-CBC file encryption, and socket-based secure chat.</p>
+      <ul>
+        <li>Code: <a href="https://github.com/luyuanxyang/crypto-utils">GitHub repo</a></li>
+        <li>Docs: <a href="#">Crypto cheat sheet (PDF)</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="y"></span> Luyuan Yang • Built with GitHub Pages
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
